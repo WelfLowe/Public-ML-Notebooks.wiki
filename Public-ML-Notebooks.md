@@ -1,1 +1,0 @@
-Here a set of Jupyter notebooks from the course Machine Learning at [Linnaeus University](https://lnu.se/) given in spring 2020.
