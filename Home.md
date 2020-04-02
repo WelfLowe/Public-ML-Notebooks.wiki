@@ -3,7 +3,7 @@ Here a set of Jupyter notebooks from the course [Machine Learning](https://lnu.s
 ### Data Preparation and Data Pre-processing
 **by Alisa Lincke**
 Introduces to the data preparation phase in an ML pipeline and goes through the steps of loading and cleaning the data, dealing with missing values, pre-analysis in order to understand the data and gain first insights,
-identifying features/predictors (independent variables) and target (dependent variable), and checking the correlation between dependent and independent variable
+identifying features/predictors (independent variables) and target (dependent variable), and checking the correlation between dependent and independent variables. The notebook uses a **Python** kernel.
 
 ### Approximate PDFs with Parzen window density estimation
 Demonstrates how to approximate a probability density function PDF of an unknown distribution with the [Parzen–Rosenblatt window](https://en.wikipedia.org/wiki/Kernel_density_estimation) method. The notebook uses a **Matlab** kernel.
