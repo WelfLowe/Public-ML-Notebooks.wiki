@@ -9,7 +9,8 @@ identifying features/predictors (independent variables) and target (dependent va
 Demonstrates how to approximate a probability density function PDF of an unknown distribution with the [Parzen–Rosenblatt window](https://en.wikipedia.org/wiki/Kernel_density_estimation) method. The notebook uses a **Matlab** kernel.
 
 ### PCA and eigendecomposition
-Shows [principle component analysis](https://en.wikipedia.org/wiki/Principal_component_analysis) and [eigendecomposition](https://en.wikipedia.org/wiki/Eigendecomposition_of_a_matrix) using basic linear algebra operations. This way it recaps some linear algebra concepts that are useful for machine learning. The notebook uses a **Matlab** kernel.
+Shows [principle component analysis](https://en.wikipedia.org/wiki/Principal_component_analysis) and [eigendecomposition](https://en.wikipedia.org/wiki/Eigendecomposition_of_a_matrix) using basic linear algebra operations. This way it recaps some linear algebra concepts that are useful for machine learning. The notebook is a complement to Chapter 2 "Linear Algebra" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville
+It uses a **Matlab** kernel.
 
 ### Concepts of probability 
 
