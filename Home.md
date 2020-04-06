@@ -11,7 +11,7 @@ Demonstrates how to approximate a probability density function PDF of an unknown
 ### PCA and eigendecomposition
 Shows [principle component analysis](https://en.wikipedia.org/wiki/Principal_component_analysis) and [eigendecomposition](https://en.wikipedia.org/wiki/Eigendecomposition_of_a_matrix) using basic linear algebra operations. This way it recaps some linear algebra concepts that are useful for machine learning. The notebook uses a **Matlab** kernel.
 
-### The concepts of probability 
+### Concepts of probability 
 
 Recaps some important concepts of [probability](https://en.wikipedia.org/wiki/Probability) studied on simulated data from the outbreak and and the spreading of a virus. We begin by studying a simple mathematical model implemented with ordinary differential equations, randomize it, and  and generate data for possible outbreak scenarios. On this data we discuss the concepts of random variables, cumulative probability distributions (CDFs) of the random variables (features), expectation of a random variable, variance and standard deviation, correlation, joint and conditional probabilities, chain rule, Bayes' Theorem etc.
 
