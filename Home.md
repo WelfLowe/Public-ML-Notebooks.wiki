@@ -12,7 +12,13 @@ Demonstrates how to approximate a probability density function PDF of an unknown
 Shows [principle component analysis](https://en.wikipedia.org/wiki/Principal_component_analysis) and [eigendecomposition](https://en.wikipedia.org/wiki/Eigendecomposition_of_a_matrix) using basic linear algebra operations. This way it recaps some linear algebra concepts that are useful for machine learning. The notebook is a complement to Chapter 2 "Linear Algebra" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville.
 It uses a **Matlab** kernel.
 
-### Probability Theory
+### Probability and Information Theory
 
-Recaps some important concepts of [probability](https://en.wikipedia.org/wiki/Probability) studied on simulated data of outbreak and spreading of viruses. We study a simple mathematical model implemented with ordinary differential equations, randomize it, and generate data for possible outbreak scenarios. On this data we discuss the concepts of random variables, cumulative probability distributions (CDFs) of the random variables, expectation of random variables, variance and standard deviation, correlation, joint and conditional probabilities, chain rule, Bayes' Theorem etc. The notebook is a complement to Chapter 3 "Probability and Information Theory" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville.
+Recaps some important concepts of [probability theory](https://en.wikipedia.org/wiki/Probability_theory) and [information theory](https://en.wikipedia.org/wiki/Information_theory) studied on simulated data of outbreak and spreading of viruses. We study a simple mathematical model implemented with ordinary differential equations, randomize it, and generate data for possible outbreak scenarios. On this data we discuss the concepts of random variables, cumulative probability distributions (CDFs) of the random variables, expectation of random variables, variance and standard deviation, correlation, joint and conditional probabilities, chain rule, Bayes' Theorem etc. The notebook is a complement to Chapter 3 "Probability and Information Theory" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville.
 It uses a **Matlab** kernel.
+
+### Bayesian Network Learning 
+
+Shows examples of [Bayesian Network](https://en.wikipedia.org/wiki/Bayesian_network) structure and parameter learning It uses the simulated dataset of outbreak and spreading of viruses generated in "Probability and Information Theory". The notebook is a complement to Chapter 3 "Probability and Information Theory" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville.
+It uses an **R** kernel.
+
