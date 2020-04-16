@@ -20,3 +20,6 @@ Recaps some important concepts of [probability theory](https://en.wikipedia.org/
 
 Shows examples of [Bayesian Network](https://en.wikipedia.org/wiki/Bayesian_network) structure and parameter learning. It uses the simulated dataset of outbreak and spreading of viruses generated in the notebook "Probability and Information Theory". The notebook is a complement to Chapter 3 "Probability and Information Theory" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville. It uses an **R** kernel.
 
+### Numerical Linear Regression  
+
+Shows examples of gradient based optimization: [Gradient Descent](https://en.wikipedia.org/wiki/Gradient_descent) and the [Newton's Method](https://en.wikipedia.org/wiki/Newton%27s_method). The optimization approaches optimize the slope and the intercept of a linear function minimizing the residual sum of squares for a given set of data points. The notebook is a complement to Chapter 4 "Numerical Computation" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville. It uses a **Matlab** kernel.
