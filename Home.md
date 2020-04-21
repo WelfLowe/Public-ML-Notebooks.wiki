@@ -23,3 +23,7 @@ Shows examples of [Bayesian Network](https://en.wikipedia.org/wiki/Bayesian_netw
 ### Numerical Linear Regression  
 
 Shows examples of gradient based optimization: [Gradient Descent](https://en.wikipedia.org/wiki/Gradient_descent) and [Newton's Method](https://en.wikipedia.org/wiki/Newton%27s_method). The approaches find the slope and the intercept of a linear function minimizing the residual sum of squares for a given set of data points. The notebook is a complement to Chapter 4 "Numerical Computation" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville. It uses a **Matlab** kernel.
+
+### Learn XOR using a Neural Network
+
+Uses a series of neural network to learn the XOR function from data until it finally arrives at a model with 100% accuracy. 
