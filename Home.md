@@ -26,4 +26,8 @@ Shows examples of gradient based optimization: [Gradient Descent](https://en.wik
 
 ### Learn XOR using a Neural Network
 
-Uses a series of neural network to learn the XOR function from data until it finally arrives at a model with 100% accuracy. 
+Uses a series of neural network models to learn the XOR function from data until it finally arrives at a model with 100% accuracy. It uses the Tensorflow framework. The notebook is a complement to Chapter 6 "Deep Feedforward Networks" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville. It uses a **Python** kernel.
+
+### Learn an XOR Neural Network using gradient-based optimization
+
+Goes through the same a series of neural network models to learn the XOR function from data as "Learn XOR using a Neural Network". However, it does not rely on Tensorflow, but constructs the models by function composition and optimizes the parameters using gradient descent. The notebook is a complement to Chapter 6 "Deep Feedforward Networks" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville. It uses a **Matlab** kernel.
