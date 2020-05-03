@@ -32,6 +32,6 @@ Uses a series of neural network models to learn the XOR function from data until
 
 Goes through the same a series of neural network models to learn the XOR function from data as "Learn XOR using a Neural Network". However, it does not rely on Tensorflow, but constructs the models by function composition and optimizes the parameters using gradient descent. The notebook is a complement to Chapter 6 "Deep Feedforward Networks" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville. It uses a **Matlab** kernel.
 
-### Regularization of linear regression with norms and constraints
+### Regularization of linear regression with norms and norm-based constraints
 
 Goes through a series of regularization techniques using vector norms and norm-based constraints. The notebook is a complement to Chapter 7 "Regularization for Deep Learning" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville. It uses a **Matlab** kernel.
