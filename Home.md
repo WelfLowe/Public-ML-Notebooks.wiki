@@ -35,3 +35,7 @@ Goes through the same a series of neural network models to learn the XOR functio
 ### Regularization of linear regression with norms and norm-based constraints
 
 Goes through a series of regularization techniques using vector norms and norm-based constraints. The notebook is a complement to Chapter 7 "Regularization for Deep Learning" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville. It uses a **Matlab** kernel.
+
+### Variants of stochastic gradient-based optimization
+
+Applies a series of stochastic gradient-based optimization algorithms to learning a simple 2D linear function using a simple neural network (with one neuron). It implements and discusses stochastic gradient descent (SGD) and extends it with adaptive learning rates, momentum, accumulated squared gradient (AdaGrad, RMSProp, ADAM). It also discusses SGD with Newton’s methods and with the conjugate gradient method. The notebook is a complement to (and corrects two bugs in algorithms of) Chapter 8 "Optimization for Training Deep Models" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville. It uses a **Matlab** kernel.
