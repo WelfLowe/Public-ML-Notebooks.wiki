@@ -39,3 +39,7 @@ Goes through a series of regularization techniques using vector norms and norm-b
 ### Variants of stochastic gradient-based optimization
 
 Applies a series of stochastic gradient-based optimization algorithms to learning a simple 2D linear function using a simple neural network (with one neuron). It implements and discusses stochastic gradient descent (SGD) and extends it with adaptive learning rates, momentum, accumulated squared gradient (AdaGrad, RMSProp, ADAM). It also discusses SGD with Newton’s methods and with the conjugate gradient method. The notebook is a complement to (and corrects two bugs in algorithms of) Chapter 8 "Optimization for Training Deep Models" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville. It uses a **Matlab** kernel.
+
+### Convolutional Neural Networks
+
+A series of (more and more complex) models is defined addressing the popular [MNIST](https://en.wikipedia.org/wiki/MNIST_database) handwritten digit image classification challenge where handwritten digits are to be classified as a number between $0$ and $9$. The series of models will eventually arrive at the one suggested in this [tutorial](https://machinelearningmastery.com/tensorflow-tutorial-deep-learning-with-tf-keras/). The notebook is a complement to (and corrects two bugs in algorithms of) Chapter 9 "Convolutional Networks" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville. It uses a **Python** kernel.
