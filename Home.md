@@ -43,3 +43,7 @@ Applies a series of stochastic gradient-based optimization algorithms to learnin
 ### Convolutional Neural Networks 
 
 A series of (more and more complex) Convolutional Neural Network models is defined and trained. All address the  [MNIST](https://en.wikipedia.org/wiki/MNIST_database) handwritten digit image classification challenge where handwritten digits are to be classified as a number between 0 and 9. The notebook uses the [Tensorflow](https://www.tensorflow.org/) framework. It is a complement to Chapter 9 "Convolutional Networks" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville. It uses a **Python** kernel.
+
+### Time series forecasting
+
+The notebook uses [Recurrent Neural Networks (RNN)](https://en.wikipedia.org/wiki/Recurrent_neural_network), more specifically Long Short-Term Memory (LSTM) networks to predict variables in epidemic processes. The notebook uses simulated data of outbreak and spreading of viruses as introduced and generated in the notebook "Probability and Information Theory". It is a complement to Chapter 10 "Sequence Modeling: Recurrent and Recursive Nets" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville. It uses a **Python** kernel.
