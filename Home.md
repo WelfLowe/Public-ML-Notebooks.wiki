@@ -38,7 +38,7 @@ Goes through a series of regularization techniques using vector norms and norm-b
 
 ### Constraint optimization 
 
-Exercises numerical optimization of problems with equality constraints using Lagrangian multipliers and gradient descent. This class of problems occurs when applying (in-)equality-based regularization. The notebook implements the ideas mentioned on [Wikipedia](https://en.wikipedia.org/wiki/Lagrange_multiplier#Example_4:_Numerical_optimization) idea. 
+Exercises numerical optimization of problems with equality constraints using Lagrangian multipliers and gradient descent. This class of problems occurs when applying (in-)equality-based regularization. The notebook implements the ideas mentioned on [Wikipedia](https://en.wikipedia.org/wiki/Lagrange_multiplier#Example_4:_Numerical_optimization) idea. It uses a **Matlab** kernel.
 
 ### Variants of stochastic gradient-based optimization
 
