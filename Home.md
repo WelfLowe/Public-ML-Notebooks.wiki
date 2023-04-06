@@ -1,4 +1,4 @@
-Here a set of Jupyter notebooks from the courses [Machine Learning](https://lnu.se/en/course/machine-learning/vaxjo-exchange-part-time-spring/), [Deep Learning](https://lnu.se/en/course/deep-machine-learning/vaxjo-exchange-part-time-spring/), and [Project in Data Intensive Systems](https://lnu.se/en/course/project-in-data-intensive-systems/vaxjo-exchange-part-time-spring/) at [Linnaeus University](https://lnu.se/) given in 2020-23.
+Here a set of Jupyter notebooks from the courses [Machine Learning](https://lnu.se/en/course/machine-learning/vaxjo-exchange-part-time-spring/), [Deep Learning](https://lnu.se/en/course/deep-machine-learning/vaxjo-exchange-part-time-spring/), and [Project in Data Intensive Systems](https://lnu.se/en/course/project-in-data-intensive-systems/vaxjo-exchange-part-time-spring/) at [Linnaeus University](https://lnu.se/) given in the years 2020-23.
 
 ### Data Preparation and Data Pre-processing
 **by Alisa Lincke**
