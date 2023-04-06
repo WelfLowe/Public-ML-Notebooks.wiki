@@ -12,7 +12,7 @@ Demonstrates how to approximate a probability density function PDF of an unknown
 Shows [principle component analysis](https://en.wikipedia.org/wiki/Principal_component_analysis) and [eigendecomposition](https://en.wikipedia.org/wiki/Eigendecomposition_of_a_matrix) using basic linear algebra operations. This way it recaps some linear algebra concepts that are useful for machine learning. The notebook is a complement to Chapter 2 "Linear Algebra" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville.
 It uses a **Matlab** kernel.
 
-### SVD and Moore-Penrose Inverse
+### Moore-Penrose Inverse and Linear Regression
 Shows [Singular Value Decomposition (SVD)](https://en.wikipedia.org/wiki/Singular_value_decomposition) and [Moore-Penrose Inverse](https://en.wikipedia.org/wiki/Moore%E2%80%93Penrose_inverse) applied to linear regression. Also this notebook is a complement to Chapter 2 "Linear Algebra" of [Deep Learning](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville.
 It uses a **Matlab** kernel.
 
