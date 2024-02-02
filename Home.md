@@ -9,7 +9,7 @@ identifying features/predictors (independent variables) and target (dependent va
 Demonstrates with generated data how to test the hypothesis if (at least one of) the predictor(s) is useful. To this end, it calculates $F$ statistics for many samples of data from the same population along with the sample mean. 
 
 ### Logistic function variants
-Demonstrates the effect of the parameters logistic function ($\beta_0$, \beta_1 that are to be fitted in logistic regression) on midpoint and slope. 
+Demonstrates the effect of the parameters logistic function ($\beta_0$ and \$beta_1$ that are to be fitted in logistic regression) on midpoint and slope. 
 
 ### Approximate PDFs with Parzen window density estimation
 Demonstrates how to approximate a probability density function PDF of an unknown distribution with the [Parzen–Rosenblatt window](https://en.wikipedia.org/wiki/Kernel_density_estimation) method. The notebook uses a **Matlab** kernel.
